@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 97974466,
       "digest": "sha256:0e40851f6b70f0bb10ccdcf6752e933ad9ab5a0c8fda810758c32ad6dd7f7d3b",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:32Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 113328976,
       "digest": "sha256:380a44b780eb5267b34db3343fc08037caf3cfbea752238400a1bc83dae40246",
-      "download_count": 9,
+      "download_count": 13,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:32Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-linux-amd64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 19833016,
       "digest": "sha256:d3ff26bf80832b27288b6aa49b072da885015991b2ac3a2ebc04b38d894652ca",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-lite-linux-amd64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 13102080,
       "digest": "sha256:376ccec0f0a8d954c0a436a5a75c146aa27d4df58dede0e8a08f357d77357e26",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-windows-amd64.exe"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 106959360,
       "digest": "sha256:c1022b25b99b228e9caae8added4107512c271e29ed67c81dc8693900f627820",
-      "download_count": 3,
+      "download_count": 6,
       "created_at": "2026-12-09T20:47:30Z",
       "updated_at": "2026-12-09T20:47:34Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-windows-amd64.exe"
@@ -615,5 +615,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/eduardofuncao/squix/tarball/v0.6.0-beta",
   "zipball_url": "https://api.github.com/repos/eduardofuncao/squix/zipball/v0.6.0-beta",
-  "body": "Squix has been getting chonky! With this intermediate release before the version 1.0 update, a bunch of quality of life features have been added, as well as a new and improved database explorer:\r\n\r\n<img width=\"788\" height=\"276\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c19a2027-5daf-49c0-8a21-1e5bf93014c9\" />\r\n\r\nTry it yourself by running `squix explore`\r\n\r\n## New features\r\n\r\n- Shared file-based query libraries per group. For example, `theoffice:dev` and `theoffice:prd` will share the same query library\r\n- Schema explorer TUI: lazy sections with counts, search, columns/indexes/DDL/relationships panels\r\n- Matviews, sequences, routines in database explorer\r\n- Table search terms persist (`/` and `f` separately) and search counters are now visible in the footer\r\n\r\n\r\n## Breaking changes\r\n\r\n- squix tables removed → use explore (`squix explore --oneline --tables`)\r\n- `explore` now opens a TUI; `--oneline` defaults to all artifact types\r\n- Queries migrate from `config.yaml` to `~/.config/squix/queries/<group>.sql` (one-way, make sure to back up config first)\r\n- `{service}:{env}` connections now share one query library; legacy sibling collisions keep first group only. \r\n- Numeric query IDs reassigned\r\n\r\n\r\n## Downloads: Which build to choose?\r\n\r\n- **full**: all drivers includeed (needs CGO for the duckdb driver)\r\n- **lite**: no DuckDB, Snowflake or Oracle.\r\n- **minimal**: only PostgreSQL, MySQL, SQLite; smallest static binary.\r\n\r\n**Full Changelog**: https://github.com/eduardofuncao/squix/compare/v0.5.4-beta...v0.6.0-beta\r\n\r\n<img width=\"474\" height=\"474\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8efa12d1-c8d0-4e11-bc84-41f38bdf579f\" />\r\n"
+  "body": "Squix has been getting chonky! With this intermediate release before the version 1.0 update, a bunch of quality of life features have been added, as well as a new and improved database explorer:\r\n\r\n<img width=\"788\" height=\"276\" alt=\"image\" src=\"https://github.com/user-attachments/assets/c19a2027-5daf-49c0-8a21-1e5bf93014c9\" />\r\n\r\nTry it yourself by running `squix explore`\r\n\r\n## New features\r\n\r\n- Shared file-based query libraries per group. For example, `theoffice:dev` and `theoffice:prd` will share the same query library\r\n- Schema explorer TUI: lazy sections with counts, search, columns/indexes/DDL/relationships panels\r\n- Matviews, sequences, routines in database explorer\r\n- Table search terms persist (`/` and `f` separately) and search counters are now visible in the footer\r\n\r\n\r\n## Breaking changes\r\n\r\n- squix tables removed → use explore (`squix explore --oneline --tables`)\r\n- `explore` now opens a TUI; `--oneline` defaults to all artifact types\r\n- Queries migrate from `config.yaml` to `~/.config/squix/queries/<group>.sql` (one-way, make sure to back up config first)\r\n- `{service}:{env}` connections now share one query library; legacy sibling collisions keep first group only. \r\n- Numeric query IDs reassigned\r\n\r\n\r\n## Downloads: Which build to choose?\r\n\r\n- **full**: all drivers includeed (needs CGO for the duckdb driver)\r\n- **lite**: no DuckDB, Snowflake or Oracle.\r\n- **minimal**: only PostgreSQL, MySQL, SQLite; smallest static binary.\r\n\r\n**Full Changelog**: https://github.com/eduardofuncao/squix/compare/v0.5.4-beta...v0.6.0-beta\r\n\r\n<img width=\"474\" height=\"474\" alt=\"image\" src=\"https://github.com/user-attachments/assets/8efa12d1-c8d0-4e11-bc84-41f38bdf579f\" />\r\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/eduardofuncao/squix/releases/475801209/reactions",
+    "total_count": 2,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 0,
+    "confused": 0,
+    "heart": 1,
+    "rocket": 1,
+    "eyes": 0
+  }
 }
