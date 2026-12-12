@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1349,
       "digest": "sha256:c52e62eb5005cd4a6c5ef838e0f10c9ccc5114c587840309d0bdb028088de0d1",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:29Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 106732128,
       "digest": "sha256:f1ffd05cc44b4f1b6395b3781d35b7ca7be06998a2f31214954c358e4c28c933",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:33Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-darwin-amd64"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 97974466,
       "digest": "sha256:0e40851f6b70f0bb10ccdcf6752e933ad9ab5a0c8fda810758c32ad6dd7f7d3b",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:32Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-darwin-arm64"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 113328976,
       "digest": "sha256:380a44b780eb5267b34db3343fc08037caf3cfbea752238400a1bc83dae40246",
-      "download_count": 13,
+      "download_count": 20,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:32Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-linux-amd64"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 103748144,
       "digest": "sha256:7925ac4238796ad4eba13bf8bfa628934e1cf96b879bf668ac1f0697dd8c932c",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-09T20:47:28Z",
       "updated_at": "2026-12-09T20:47:33Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-linux-arm64"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 20185760,
       "digest": "sha256:c365a0f31ceb30230ab03f5a67ba18c39d824fc6fe93a4aeced48667818fe801",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-lite-darwin-amd64"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 19290386,
       "digest": "sha256:eec387b01f549921d5534145ceccb2ec6dff4af110e28ec0d6f9c62018a67fa7",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-lite-darwin-arm64"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 19833016,
       "digest": "sha256:d3ff26bf80832b27288b6aa49b072da885015991b2ac3a2ebc04b38d894652ca",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-lite-linux-amd64"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 18809016,
       "digest": "sha256:69f4c6a3866ed09731b5f149f85d4c7bd39cd237b2030662cdc89c4c37b19f0c",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-lite-linux-arm64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 20296704,
       "digest": "sha256:f00db65ea4997fa17ba87e8edb0fe778819a2eb55b68bf5f56ffc3bddb48a3b1",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:31Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-lite-windows-amd64.exe"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 12982224,
       "digest": "sha256:57fedfca1cc601173ca3d932bdad69dd7e3c4aeff61d8279edbee2b97339d331",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-darwin-amd64"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 12393666,
       "digest": "sha256:30c80095e3c559111ff69f4b7f4015041b3d1673c9a593add44bff6bc3e57d11",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-darwin-arm64"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 12726456,
       "digest": "sha256:f2a67428a7371f8a80c31f6f9052eb3aa24f9237b45ffa1bc20c836a04d7a3ff",
-      "download_count": 2,
+      "download_count": 4,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-linux-amd64"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 12124344,
       "digest": "sha256:142d725c4d8574e153061ab95d812dec101f2f654c8cc3400c23ca62973b14ff",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-linux-arm64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 13102080,
       "digest": "sha256:376ccec0f0a8d954c0a436a5a75c146aa27d4df58dede0e8a08f357d77357e26",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-windows-amd64.exe"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 106959360,
       "digest": "sha256:c1022b25b99b228e9caae8added4107512c271e29ed67c81dc8693900f627820",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-12-09T20:47:30Z",
       "updated_at": "2026-12-09T20:47:34Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-windows-amd64.exe"
