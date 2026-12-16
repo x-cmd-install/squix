@@ -14,26 +14,26 @@ x install squix
 
 ## Code insight
 
-Total: **19,536** lines of code across **124** files in the top 5 languages.
+Total: **30,753** lines of code across **153** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 18,990 | 683 | 2,985 | 117 |
-| Yaml | 227 | 1 | 31 | 3 |
-| Sql | 117 | 11 | 10 | 1 |
-| Nix | 100 | 5 | 17 | 2 |
-| Sh | 77 | 14 | 23 | 1 |
+| Go | 20,326 | 842 | 3,151 | 135 |
+| Json | 7,904 | 0 | 0 | 3 |
+| TypeScript | 1,170 | 35 | 72 | 8 |
+| JavaScript | 497 | 36 | 43 | 3 |
+| Yaml | 246 | 4 | 32 | 4 |
 
 ## Source
 
 - **Upstream**: <https://github.com/eduardofuncao/squix>
-- **Homepage**: <https://squix.live.eduardofuncao.com/>
+- **Homepage**: <https://squix.eduardofuncao.com/>
 - **License**: MIT
 
 ## Release
 
 - **Latest**: `v0.6.0-beta` (2026-12-09)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-16
 - **Assets in release**: 16
 
 ## Popularity
@@ -42,18 +42,18 @@ Total: **19,536** lines of code across **124** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 24 · **Open PRs**: 1 · **Closed issues**: 52 · **Open issues**: 5 · **Commits**: 273
+- **Releases**: 15 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 52 · **Open issues**: 5 · **Commits**: 278
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 1 | 0 | 0 | 0 | 1 |
-| last60d | 2026-10-16 | 1 | 1 | 0 | 0 | 0 | 2 |
-| 90d | 2026-09-16 | 2 | 2 | 0 | 1 | 0 | 4 |
-| last180d | 2026-06-18 | 7 | 9 | 1 | 14 | 2 | 24 |
-| 360d | 2025-12-20 | 15 | 24 | 1 | 50 | 5 | 213 |
-| last720d | 2024-12-25 | 15 | 24 | 1 | 52 | 5 | 273 |
+| 30d | 2026-11-16 | 1 | 2 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-17 | 1 | 2 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-17 | 2 | 3 | 0 | 1 | 0 | 9 |
+| last180d | 2026-06-19 | 7 | 10 | 1 | 14 | 2 | 29 |
+| 360d | 2025-12-21 | 15 | 25 | 1 | 50 | 5 | 218 |
+| last720d | 2024-12-26 | 15 | 25 | 1 | 52 | 5 | 278 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for squix lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:35:52Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T13:47:17Z._
