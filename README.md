@@ -38,22 +38,22 @@ Total: **30,753** lines of code across **153** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 284 · **Forks**: 22 · **Open issues**: 57 · **Contributors**: 9
+- **Stars**: 290 · **Forks**: 22 · **Open issues**: 62 · **Contributors**: 9
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 52 · **Open issues**: 5 · **Commits**: 277
+- **Releases**: 15 · **Merged PRs**: 25 · **Open PRs**: 1 · **Closed issues**: 52 · **Open issues**: 10 · **Commits**: 277
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 1 | 2 | 0 | 0 | 0 | 5 |
-| last60d | 2026-10-19 | 1 | 2 | 0 | 0 | 0 | 6 |
-| 90d | 2026-09-19 | 2 | 3 | 0 | 1 | 0 | 8 |
-| last180d | 2026-06-21 | 7 | 10 | 1 | 14 | 2 | 28 |
-| 360d | 2025-12-23 | 15 | 25 | 1 | 50 | 5 | 217 |
-| last720d | 2024-12-28 | 15 | 25 | 1 | 52 | 5 | 277 |
+| 30d | 2026-11-19 | 1 | 2 | 0 | 0 | 5 | 5 |
+| last60d | 2026-10-20 | 1 | 2 | 0 | 0 | 5 | 6 |
+| 90d | 2026-09-20 | 2 | 3 | 0 | 1 | 5 | 8 |
+| last180d | 2026-06-22 | 7 | 9 | 1 | 13 | 7 | 28 |
+| 360d | 2025-12-24 | 15 | 25 | 1 | 50 | 10 | 217 |
+| last720d | 2024-12-29 | 15 | 25 | 1 | 52 | 10 | 277 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for squix lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:59:52Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:43:45Z._
