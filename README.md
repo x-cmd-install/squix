@@ -48,12 +48,12 @@ Total: **30,753** lines of code across **153** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 1 | 2 | 0 | 0 | 5 | 5 |
-| last60d | 2026-10-23 | 1 | 2 | 0 | 0 | 5 | 6 |
-| 90d | 2026-09-23 | 1 | 2 | 0 | 0 | 5 | 6 |
-| last180d | 2026-06-25 | 6 | 6 | 1 | 13 | 7 | 24 |
-| 360d | 2025-12-27 | 15 | 25 | 1 | 50 | 10 | 217 |
-| last720d | 2025-01-01 | 15 | 25 | 1 | 52 | 10 | 277 |
+| 30d | 2026-11-23 | 1 | 2 | 0 | 0 | 5 | 5 |
+| last60d | 2026-10-24 | 1 | 2 | 0 | 0 | 5 | 6 |
+| 90d | 2026-09-24 | 1 | 2 | 0 | 0 | 5 | 6 |
+| last180d | 2026-06-26 | 6 | 5 | 1 | 13 | 7 | 24 |
+| 360d | 2025-12-28 | 15 | 25 | 1 | 50 | 10 | 217 |
+| last720d | 2025-01-02 | 15 | 25 | 1 | 52 | 10 | 277 |
 
 ## Release assets
 
@@ -76,14 +76,6 @@ Total: **30,753** lines of code across **153** files in the top 5 languages.
 | [squix-minimal-windows-amd64.exe](https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-windows-amd64.exe) | 12.5 MiB | `native/win/x64` |
 | [squix-windows-amd64.exe](https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-windows-amd64.exe) | 102.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **4** distros on [repology.org](https://repology.org/project/squix). **1** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.5.0-beta` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for squix lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `squix` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +85,4 @@ Install metadata for squix lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:10:19Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:32:43Z._
