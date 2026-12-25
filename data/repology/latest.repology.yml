@@ -44,3 +44,16 @@
     - eduardofuncao@hotmail.com
   licenses:
     - MIT
+- repo: vaur
+  srcname: squix-bin
+  binname: squix-bin
+  visiblename: squix-bin
+  version: 0.6.0
+  origversion: 0.6.0-1
+  status: newest
+  summary: A minimal CLI tool for managing and executing SQL queries across multiple databases
+  maintainers:
+    - dominiquini@aur
+    - karesztrk@aur
+  licenses:
+    - MIT
