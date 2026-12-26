@@ -38,7 +38,7 @@ Total: **30,753** lines of code across **153** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 292 · **Forks**: 23 · **Open issues**: 63 · **Contributors**: 9
+- **Stars**: 293 · **Forks**: 24 · **Open issues**: 63 · **Contributors**: 9
 
 ## Totals (cumulative)
 
@@ -48,12 +48,12 @@ Total: **30,753** lines of code across **153** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 2 | 0 | 0 | 6 | 5 |
-| last60d | 2026-10-26 | 1 | 2 | 0 | 0 | 6 | 6 |
-| 90d | 2026-09-26 | 1 | 2 | 0 | 0 | 6 | 6 |
-| last180d | 2026-06-28 | 6 | 5 | 1 | 13 | 8 | 24 |
-| 360d | 2025-12-30 | 15 | 25 | 1 | 50 | 11 | 217 |
-| last720d | 2025-01-04 | 15 | 25 | 1 | 52 | 11 | 277 |
+| 30d | 2026-11-26 | 1 | 2 | 0 | 0 | 6 | 5 |
+| last60d | 2026-10-27 | 1 | 2 | 0 | 0 | 6 | 6 |
+| 90d | 2026-09-27 | 1 | 2 | 0 | 0 | 6 | 6 |
+| last180d | 2026-06-29 | 6 | 5 | 1 | 12 | 8 | 24 |
+| 360d | 2025-12-31 | 15 | 25 | 1 | 50 | 11 | 217 |
+| last720d | 2025-01-05 | 15 | 25 | 1 | 52 | 11 | 277 |
 
 ## Release assets
 
@@ -76,14 +76,6 @@ Total: **30,753** lines of code across **153** files in the top 5 languages.
 | [squix-minimal-windows-amd64.exe](https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-windows-amd64.exe) | 12.5 MiB | `native/win/x64` |
 | [squix-windows-amd64.exe](https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-windows-amd64.exe) | 102.0 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **5** distros on [repology.org](https://repology.org/project/squix). **2** are ✅ on the latest upstream release, **3** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `0.5.0-beta` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for squix lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `squix` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -93,4 +85,4 @@ Install metadata for squix lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:51:38Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:32:19Z._
