@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 19833016,
       "digest": "sha256:d3ff26bf80832b27288b6aa49b072da885015991b2ac3a2ebc04b38d894652ca",
-      "download_count": 17,
+      "download_count": 18,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-lite-linux-amd64"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 20296704,
       "digest": "sha256:f00db65ea4997fa17ba87e8edb0fe778819a2eb55b68bf5f56ffc3bddb48a3b1",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:31Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-lite-windows-amd64.exe"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 12726456,
       "digest": "sha256:f2a67428a7371f8a80c31f6f9052eb3aa24f9237b45ffa1bc20c836a04d7a3ff",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-linux-amd64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 13102080,
       "digest": "sha256:376ccec0f0a8d954c0a436a5a75c146aa27d4df58dede0e8a08f357d77357e26",
-      "download_count": 4,
+      "download_count": 5,
       "created_at": "2026-12-09T20:47:29Z",
       "updated_at": "2026-12-09T20:47:30Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-minimal-windows-amd64.exe"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 106959360,
       "digest": "sha256:c1022b25b99b228e9caae8added4107512c271e29ed67c81dc8693900f627820",
-      "download_count": 12,
+      "download_count": 14,
       "created_at": "2026-12-09T20:47:30Z",
       "updated_at": "2026-12-09T20:47:34Z",
       "browser_download_url": "https://github.com/eduardofuncao/squix/releases/download/v0.6.0-beta/squix-windows-amd64.exe"
